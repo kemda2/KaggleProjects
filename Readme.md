@@ -1,6 +1,6 @@
 # Kaggle Projects
 
-Notes, analysis and results from my Kaggle Playground Series competitions (2026).
+Results and notes from my Kaggle Playground Series competitions (2026).
 I work on tabular data with feature engineering, gradient boosting and cross-validation.
 
 ## Results
