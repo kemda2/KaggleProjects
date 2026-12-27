@@ -1,86 +1,27 @@
-# KaggleProjects
-A collection of Kaggle competition projects showcasing end-to-end machine learning pipelines, feature engineering, model optimization, and performance evaluation.
+# Kaggle Projects
 
-# Kaggle Projects Portfolio
+Notes, analysis and results from my Kaggle Playground Series competitions (2026).
+I work on tabular data with feature engineering, gradient boosting and cross-validation.
 
-This repository contains my Kaggle competition and practice projects.  
-Each project demonstrates a complete machine learning workflow — from data exploration to model deployment-ready pipelines.
+## Results
 
-## 📌 About This Repository
+| Competition | Rank | Top |
+|---|---|---|
+| S6E6 Stellar Class | 553 / 2,817 | 20% |
+| S6E4 Irrigation Need | 942 / 4,316 | 22% |
+| S6E8 Smartphone Addiction | 840 / 3,532 | 24% |
+| S6E2 Heart Disease | 1,043 / 4,371 | 24% |
+| S6E3 Customer Churn | 1,040 / 4,143 | 26% |
+| S6E11 Credit Card Fraud | 1,308 / 3,769 | 35% |
+| S6E5 F1 Pit Stops | 1,169 / 3,023 | 39% |
+| S6E10 Airline Satisfaction | 1,463 / 3,735 | 40% |
+| S6E7 Student Health Risk | 1,388 / 3,356 | 42% |
+| S6E12 Employee Attrition | In progress | - |
 
-The goal of this repository is to:
+## Tools
 
-- Showcase my machine learning and data science skills
-- Demonstrate structured problem-solving approaches
-- Present clean, reproducible, and well-documented code
-- Share insights and model performance results
+Python, pandas, scikit-learn, LightGBM, XGBoost, CatBoost, Optuna
 
----
+## Contact
 
-## 🧠 Skills & Technologies Used
-
-- Python
-- Pandas & NumPy
-- Scikit-Learn
-- XGBoost / LightGBM
-- Matplotlib & Seaborn
-- Feature Engineering
-- Model Tuning & Cross Validation
-
----
-
-## 🚀 Workflow Overview
-
-For most projects, the workflow follows these steps:
-
-1. Data Cleaning & Preprocessing  
-2. Exploratory Data Analysis (EDA)  
-3. Feature Engineering  
-4. Model Selection  
-5. Hyperparameter Tuning  
-6. Cross Validation  
-7. Final Evaluation & Submission  
-
----
-
-## 📊 Example Projects
-
-- Classification problems
-- Regression problems
-- Time series forecasting
-- Feature engineering experiments
-- Ensemble modeling
-
-(Each project folder contains detailed explanations.)
-
----
-
-## 📈 Model Evaluation Metrics
-
-Depending on the competition type:
-
-- Accuracy
-- F1 Score
-- ROC-AUC
-- RMSE
-- MAE
-- Log Loss
-
----
-
-## 🔥 Goals
-
-- Improve Kaggle competition rankings
-- Build production-ready ML pipelines
-- Continuously improve model performance
-- Apply advanced feature engineering techniques
-
----
-
-## 📬 Contact
-
-Feel free to connect with me on LinkedIn or reach out for collaboration opportunities.
-
----
-
-⭐ If you find this repository helpful, feel free to star it!
+[Kaggle](https://www.kaggle.com/kemalmusabdayioglu) · [LinkedIn](https://www.linkedin.com/in/kemda2/)
