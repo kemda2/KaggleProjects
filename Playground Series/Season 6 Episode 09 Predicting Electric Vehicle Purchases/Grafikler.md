@@ -1,57 +1,63 @@
-# Devamlı Sayısal Değişkenler
+# S6E9 Electric Vehicle Purchases
 
-## Yaş
+Exploratory data analysis only. I did not submit to this competition.
 
-![](i/Yas_Hedef_Grafigi.png)
+Chart labels are in Turkish: "AldiMi" / "Satın Alma Durumu" = purchased (1 = yes, 0 = no), "Gözlem Sayısı" = number of observations.
 
-## Yıllık Gelir
+# Continuous Numerical Variables
 
-![](i/YillikGelir_Hedef_Grafigi.png)
+## Age
 
-## İşe Mesafe
+![Age vs. target](i/Yas_Hedef_Grafigi.png)
 
-![](i/IseMesafe_Hedef_Grafigi.png)
+## Annual Income
 
-# Kesikli Sayısal Değişken
+![Annual income vs. target](i/YillikGelir_Hedef_Grafigi.png)
 
-## Sahip Olunan Araba Sayısı
+## Commute Distance
 
-![](i/ArabaSayisi_Hedef_Grafigi.png)
+![Commute distance vs. target](i/IseMesafe_Hedef_Grafigi.png)
 
-## Eve Yakın Şarj İstasyonu Sayısı
+# Discrete Numerical Variables
 
-![](i/EveYakinSarj_Hedef_Grafigi.png)
+## Number of Cars Owned
 
-## İşe Yakın Şarj İstasyonu Sayısı
+![Number of cars owned vs. target](i/ArabaSayisi_Hedef_Grafigi.png)
 
-![](i/IseYakinSarj_Hedef_Grafigi.png)
+## Number of Charging Stations Near Home
 
-## Çevresel Kaygı Seviyesi
+![Charging stations near home vs. target](i/EveYakinSarj_Hedef_Grafigi.png)
 
-![](i/CevreselKaygi_Hedef_Grafigi.png)
+## Number of Charging Stations Near Work
 
-# Kategorik Değişkenler
+![Charging stations near work vs. target](i/IseYakinSarj_Hedef_Grafigi.png)
 
-## Cinsiyet
+## Environmental Concern Level
 
-![](i/Cinsiyet_Hedef_Grafigi.png)
+![Environmental concern level vs. target](i/CevreselKaygi_Hedef_Grafigi.png)
 
-## Yaşam Yeri Türü
+# Categorical Variables
 
-![](i/YasamYeri_Hedef_Grafigi.png)
+## Gender
 
-## Araba Tipi
+![Gender vs. target](i/Cinsiyet_Hedef_Grafigi.png)
 
-![](i/ArabaTipi_Hedef_Grafigi.png)
+## Residential Area Type
 
-## Evde Şarj İmkanı
+![Residential area type vs. target](i/YasamYeri_Hedef_Grafigi.png)
 
-![](i/EvdeSarj_Hedef_Grafigi.png)
+## Car Type
 
-## Teşvik Var Mı
+![Car type vs. target](i/ArabaTipi_Hedef_Grafigi.png)
 
-![](i/Tesvik_Hedef_Grafigi.png)
+## Home Charging Availability
 
-## Menzil Kaygısı Seviyesi
+![Home charging availability vs. target](i/EvdeSarj_Hedef_Grafigi.png)
 
-![](i/MenzilKaygisi_Hedef_Grafigi.png)
+## Incentive Availability
+
+![Incentive availability vs. target](i/Tesvik_Hedef_Grafigi.png)
+
+## Range Anxiety Level
+
+![Range anxiety level vs. target](i/MenzilKaygisi_Hedef_Grafigi.png)
