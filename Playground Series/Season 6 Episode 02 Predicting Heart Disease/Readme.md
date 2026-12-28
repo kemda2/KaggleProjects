@@ -3,7 +3,7 @@
 Binary classification on 630,000 synthetic patient records, scored by ROC AUC.
 **Competition rank: 1,043 / 4,371 (top 24%).**
 
-**[Open the full notebook](Notebooks/s6e2%20heart%20disease%20solution.ipynb)**
+**[Open the full notebook](s6e2%20heart%20disease%20solution.ipynb)** · [Kaggle notebook](https://www.kaggle.com/code/kemalmusabdayioglu/predicting-heart-disease-kaggle-playground-s6e2)
 
 ## Key finding
 
