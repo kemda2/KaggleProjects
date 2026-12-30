@@ -4,7 +4,7 @@
 **Data:** 594,194 training rows, 254,655 test rows.
 **Competition result:** 1,040th of 4,143 (top 26%).
 
-[Competition](https://www.kaggle.com/competitions/playground-series-s6e3) | [Kaggle notebook](https://www.kaggle.com/code/kemalmusabdayioglu/predicting-customer-churn-kaggle-playground-s6e3) | [Notebook in this repo](s6e3-customer-churn-solution.ipynb)
+[Competition](https://www.kaggle.com/competitions/playground-series-s6e3) | [Kaggle notebook](https://www.kaggle.com/code/kemalmusabdayioglu/predicting-customer-churn-kaggle-playground-s6e3) | [Notebook in this repo](predicting-customer-churn-kaggle-playground-s6e3.ipynb)
 
 ## Key finding
 
