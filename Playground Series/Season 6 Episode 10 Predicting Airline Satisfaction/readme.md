@@ -51,4 +51,7 @@ At a flight distance of 1,426, 76% are satisfied. At 1,428 it is 32%. Most of th
 
 - Split the passengers into groups before looking at the ratings. The main pattern is invisible in the averages.
 - More columns are not a better model. 44 come within 0.0002 of 457.
-- A rating of 0 is not the worst rating.
+- A rating of 0 is not the worst rating. It seems to mean "not used" or "not answered".
+- The ratings come from the same survey as the satisfaction. They explain it, but they do not predict it before the flight.
+
+![Leaderboard](i/lb.png)
