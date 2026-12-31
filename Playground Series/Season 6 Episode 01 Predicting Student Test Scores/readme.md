@@ -50,5 +50,3 @@ Students with 5.28 study hours score 3.5 points above the formula, those with 5.
 - Check whether neighbouring values behave alike. Most of the gain came from there.
 - Look for limits in the target. 2.5% of the students have exactly 100 points, so a straight line is not quite right.
 - These numbers describe synthetic data. They are not advice, and they do not show that better sleep causes better scores.
-
-![Leaderboard](i/lb.png)
