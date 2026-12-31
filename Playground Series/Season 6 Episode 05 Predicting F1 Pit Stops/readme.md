@@ -27,7 +27,7 @@ Rows that contradict themselves are the most informative ones.
 | Larger LightGBM | 0.95208 |
 | **Blend of LightGBM and XGBoost** | **0.952** |
 
-**Late submission of this notebook:** private 0.95193, public 0.95163. The rank above comes from my original entry, not from this rework.
+**Late submission of this notebook:** private 0.95193, public 0.95163. My competition entry scored 0.94968 on the private test set. The rank above comes from that entry, not from this rework.
 
 ![Gain per feature set](im/feature_gains.png)
 

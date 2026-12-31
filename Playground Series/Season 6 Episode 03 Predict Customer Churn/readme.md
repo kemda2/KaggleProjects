@@ -22,7 +22,7 @@
 | + `TotalCharges` encoded by exact value | 0.91787 |
 | Blend of LightGBM, XGBoost and CatBoost | **0.91829** |
 
-**Late submission of this notebook:** private 0.91708, public 0.91599. The best public score among my earlier notebooks was 0.91411. The rank above comes from my original entry, not from this rework.
+**Late submission of this notebook:** private 0.91708, public 0.91599. My competition entry scored 0.91545 on the private test set. The rank above comes from that entry, not from this rework.
 
 ![Gain per feature set](i/feature_gains.png)
 

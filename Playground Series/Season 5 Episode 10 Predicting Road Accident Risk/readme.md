@@ -50,7 +50,7 @@ The rank above comes from the entry, not from this rework.
 
 - Roads that are identical in all twelve columns still differ in risk by 0.057. No model can predict that part.
 - On most roads the models barely change the formula. The typical correction is 0.009.
-- They do help on roads with four or more accidents. There the error falls from 0.10 to 0.14 for the formula to about 0.065 for the blend. These are only 0.5% of the roads.
+- They do help on roads with four or more accidents. There the formula has an error of 0.10 to 0.14, the blend only about 0.065. These are only 0.5% of the roads.
 
 ![Error of each step, and error by number of reported accidents](i/limit.png)
 

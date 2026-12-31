@@ -34,7 +34,7 @@ Up to 2 points means Low, 3 to 5 Medium, 6 or more High.
 | + exact values, target-encoded | 0.97923 |
 | Blend of LightGBM and XGBoost | **0.97950** |
 
-**Late submission of this notebook:** private 0.97915, public 0.97934. The rank above comes from my original entry, not from this rework.
+**Late submission of this notebook:** private 0.97915, public 0.97934. My competition entry scored 0.97294 on the private test set. The rank above comes from that entry, not from this rework.
 
 ![Gain per feature set](im/feature_gains.png)
 
