@@ -1,51 +1,42 @@
-# Mercedes Test Bench: Four Families of Cars
+# Kaggle Projects
 
-**Task:** predict how many seconds a car spends on the test bench from its options (R², higher is better).
-**Data:** 4,209 cars with a known time, 4,209 without, 376 anonymous columns. Real data from Daimler.
-**Test score:** 0.54695 private (late submission, first place 0.55550).
+I take tabular competitions apart: what is in the data, which model fits it, and what did not work. Each project has a full notebook with outputs, a short README with the main finding, and a score on the real test set.
 
-[Competition](https://www.kaggle.com/competitions/mercedes-benz-greener-manufacturing) | [Kaggle notebook](https://www.kaggle.com/code/kemalmusabdayioglu/mercedes-test-bench-four-families-of-cars) | [Notebook in this repo](mercedes-test-bench-four-families-of-cars.ipynb)
+## Playground Series, Season 6 (2026)
 
-## Key findings
+| Project | Main finding | Metric | Private score | Rank in the competition |
+|---|---|---|---|---|
+| [S6E2 Heart Disease](Playground%20Series/Season%206%20Episode%2002%20Predicting%20Heart%20Disease) | A logistic regression beats the boosted trees | ROC AUC | 0.95525 | 1,043 of 4,371 |
+| [S6E3 Customer Churn](Playground%20Series/Season%206%20Episode%2003%20Predict%20Customer%20Churn) | The total charge is a hidden group label, not an amount | ROC AUC | 0.91708 | 1,040 of 4,143 |
+| [S6E4 Irrigation Need](Playground%20Series/Season%206%20Episode%2004%20Predicting%20Irrigation%20Need) | Six yes/no questions reproduce 98.4% of the labels | Balanced accuracy | 0.97915 | 942 of 4,316 |
+| [S6E5 F1 Pit Stops](Playground%20Series/Season%206%20Episode%2005%20Predicting%20F1%20Pit%20Stops) | Rows that contradict themselves say the most | ROC AUC | 0.95193 | 1,169 of 3,023 |
+| [S6E6 Stellar Class](Playground%20Series/Season%206%20Episode%2006%20Predicting%20Stellar%20Class) | Where the telescope pointed says a lot about what it saw | Balanced accuracy | 0.97044 | 553 of 2,817 |
+| [S6E7 Student Health](Playground%20Series/Season%206%20Episode%2007%20Predicting%20Student%20Health%20Risk) | Three columns decide the label, and a quarter of the rows miss one | Balanced accuracy | 0.95030 | 1,388 of 3,356 |
+| [S6E8 Phone Addiction](Playground%20Series/Season%206%20Episode%2008%20Predicting%20Smartphone%20Addiction) | Below six hours a day, it matters what the phone is used for | ROC AUC | 0.96997 | 840 of 3,532 |
+| [S6E9 EV Purchases](Playground%20Series/Season%206%20Episode%2009%20Predicting%20Electric%20Vehicle%20Purchases) | Without a subsidy, even the most concerned people rarely buy | ROC AUC | 0.94526 | did not take part |
+| [S6E10 Airline Satisfaction](Playground%20Series/Season%206%20Episode%2010%20Predicting%20Airline%20Satisfaction) | On personal trips, comfort does not count, wifi does | ROC AUC | 0.96125 | 1,463 of 3,735 |
+| [S6E11 Card Fraud](Playground%20Series/Season%206%20Episode%2011%20Predicting%20Credit%20Card%20Fraud) | One warning sign means little, four mean fraud | ROC AUC | 0.94766 | 1,308 of 3,769 |
 
-**1. There are four families of cars.** The 47 codes in column X0 fall into four levels of about 77, 91, 102 and 111 seconds. Three yes/no options are enough to find the family.
+The private scores are late submissions of the notebooks in this repository, which I reworked after each competition had ended. The ranks come from my original entries.
 
-![Median test time per code in column X0](i/families.png)
+S6E12 (Employee Attrition) is in progress.
 
-**2. The options do not explain the long tests.** One car in 15 takes more than 15 seconds longer than usual for its family. A model cannot tell from the options which cars these will be (AUC 0.54, where 0.5 is guessing).
+## Other competitions
 
-![Distribution of the test time in each family](i/tails.png)
+| Project | Main finding | Metric | Test score |
+|---|---|---|---|
+| [Mercedes Test Bench](Mercedes-Benz%20Greener%20Manufacturing) | Three yes/no questions predict the test time almost as well as machine learning | R² | 0.54695 |
+| [Road Accident Risk (S5E10)](Playground%20Series/Season%205%20Episode%2010%20Predicting%20Road%20Accident%20Risk) | Five simple terms explain 88% of the variance | RMSE | 0.05571 |
+| [Titanic](Titanic) | Women and boys on the same ticket lived or died together | Accuracy | 0.79904 |
 
-Every family has a sharp start and a long tail. In quality work this points to the process rather than the product: repeated tests, waiting time, the test bench or the operator. The data has no columns for these, so this is a hypothesis.
+The Mercedes and Road Accident scores are private scores of late submissions. I did not take part in the Mercedes competition in 2017. In Road Accident Risk my original entry ranked 900th of 4,083.
 
-## Results
+## How I work
 
-| Approach | R² in cross-validation |
-|---|---|
-| **Three questions, one average time per family** | **0.561** |
-| Decision tree with 3 levels | 0.562 |
-| LightGBM on all options | 0.565 |
-| **Blend of LightGBM and random forest on top of the families** | **0.571** |
+- **Same yardstick for every model:** 5-fold cross-validation, compared fold by fold.
+- **Explore first:** every chart ends in a finding and a decision.
+- **Honest numbers:** each notebook shows where the model is weak and what did not work.
 
-![R² of the three questions and the models](i/models.png)
+**Tools:** Python, pandas, scikit-learn, LightGBM, XGBoost, CatBoost, PyTorch, matplotlib
 
-Machine learning adds 0.01 to the three questions. The gain is small but larger than chance.
-
-## Comparison with the winner
-
-- The [first place](https://www.kaggle.com/competitions/mercedes-benz-greener-manufacturing/writeups/gmobaz-1st-place-solution) found the same structure in another way. His strongest feature, the pair X314 and X315, separates families A and B from C and D in 99.9% of the cars.
-- His ideas did not improve my model in cross-validation (+0.0001). I could not find the reason for the gap of 0.009 on the test set.
-
-## How much of a score is luck?
-
-- Cars with exactly the same options still differ with a standard deviation of 8 seconds.
-- On test sets of the real size the same blend scores anywhere between 0.50 and 0.63.
-- A single car that took 265 seconds changes the R² by 0.03.
-
-The test score of 0.547 is lower than the 0.571 from cross-validation, but well inside this range.
-
-## What I would tell the test engineers
-
-1. The options set the planned time. Four families are enough for scheduling the bench.
-2. The long tests are not a matter of options. Record the reason for every test that runs more than 15 seconds over.
-3. Then a second look at the data can show which causes are worth fixing.
+[Kaggle profile](https://www.kaggle.com/kemalmusabdayioglu)
