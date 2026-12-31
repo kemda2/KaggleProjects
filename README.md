@@ -25,7 +25,11 @@ S6E12 (Employee Attrition) is in progress.
 
 | Project | Main finding | Metric | Test score |
 |---|---|---|---|
+| [Mercedes Test Bench](Mercedes-Benz%20Greener%20Manufacturing) | Three yes/no questions predict the test time almost as well as machine learning | R² | 0.54695 |
+| [Road Accident Risk (S5E10)](Playground%20Series/Season%205%20Episode%2010%20Predicting%20Road%20Accident%20Risk) | Five simple terms explain 88% of the variance | RMSE | 0.05571 |
 | [Titanic](Titanic) | Women and boys on the same ticket lived or died together | Accuracy | 0.79904 |
+
+The Mercedes and Road Accident scores are private scores of late submissions. I did not take part in the Mercedes competition in 2017. In Road Accident Risk my original entry ranked 900th of 4,083.
 
 ## How I work
 
