@@ -15,10 +15,17 @@ I take tabular competitions apart: what is in the data, which model fits it, and
 | [S6E8 Phone Addiction](Playground%20Series/Season%206%20Episode%2008%20Predicting%20Smartphone%20Addiction) | Below six hours a day, it matters what the phone is used for | ROC AUC | 0.96997 | 840 of 3,532 |
 | [S6E9 EV Purchases](Playground%20Series/Season%206%20Episode%2009%20Predicting%20Electric%20Vehicle%20Purchases) | Without a subsidy, even the most concerned people rarely buy | ROC AUC | 0.94526 | did not take part |
 | [S6E10 Airline Satisfaction](Playground%20Series/Season%206%20Episode%2010%20Predicting%20Airline%20Satisfaction) | On personal trips, comfort does not count, wifi does | ROC AUC | 0.96125 | 1,463 of 3,735 |
+| [S6E11 Card Fraud](Playground%20Series/Season%206%20Episode%2011%20Predicting%20Credit%20Card%20Fraud) | One warning sign means little, four mean fraud | ROC AUC | 0.94766 | 1,308 of 3,769 |
 
 The private scores are late submissions of the notebooks in this repository, which I reworked after each competition had ended. The ranks come from my original entries.
 
-S6E11 (Credit Card Fraud) and S6E12 (Employee Attrition) are in progress.
+S6E12 (Employee Attrition) is in progress.
+
+## Other competitions
+
+| Project | Main finding | Metric | Test score |
+|---|---|---|---|
+| [Titanic](Titanic) | Women and boys on the same ticket lived or died together | Accuracy | 0.79904 |
 
 ## How I work
 
